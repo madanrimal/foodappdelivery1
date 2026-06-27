@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickFood | Premium Delivery</title>
+    <style>
+      :root { --bg:#fff8f0; --surface:#ffffff; --text:#24170e; --muted:#6c533f; --accent:#ff6b1a; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: Segoe UI, Arial, sans-serif; background: linear-gradient(135deg, #fff8ef 0%, #ffe5c7 100%); color: var(--text); }
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 30px; }
+      .card { background: var(--surface); border-radius: 30px; box-shadow: 0 18px 45px rgba(0,0,0,0.12); padding: 32px; }
+      .brand { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+      .brand-mark { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--accent), #ff9b3d); color: white; font-weight: 800; }
+      h1 { margin: 0 0 10px; font-size: 2.3rem; }
+      p { line-height: 1.7; color: var(--muted); }
+      .btn { display: inline-block; margin-top: 14px; padding: 12px 18px; background: var(--accent); color: white; text-decoration: none; border-radius: 999px; font-weight: 700; }
+      .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
+      .panel { padding: 18px; border-radius: 20px; background: #fffaf4; border: 1px solid #f3e0ca; }
+      .panel h3 { margin: 0 0 8px; }
+      .note { margin-top: 16px; font-weight: 600; }
+      @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <div class="brand">
+          <div class="brand-mark">Q</div>
+          <div>
+            <strong>QuickFood</strong>
+            <div>Premium food delivery</div>
+          </div>
+        </div>
+        <h1>QuickFood business portal</h1>
+        <p>Your premium food delivery experience is now live and ready to impress customers with a modern, commercial-style website.</p>
+        <a class="btn" href="/">Open the QuickFood website</a>
+        <div class="grid">
+          <div class="panel">
+            <h3>Featured sections</h3>
+            <p>Hero, restaurant cards, how-it-works, reviews, partner CTA, and polished footer.</p>
+          </div>
+          <div class="panel">
+            <h3>Business address</h3>
+            <p>Visit your branded QuickFood site at <strong>http://localhost:8000/quickfood/</strong></p>
+          </div>
+        </div>
+        <p class="note">QuickFood is now available at the local business URL above.</p>
+      </div>
+    </div>
+  </body>
+</html>

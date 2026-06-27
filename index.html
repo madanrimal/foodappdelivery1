@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickFood | Fast Premium Delivery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">Q</span>
+        <span>
+          <strong>QuickFood</strong>
+          <small>Premium food delivery</small>
+        </span>
+      </a>
+      <nav class="topnav">
+        <a href="#how-it-works">How it works</a>
+        <a href="#restaurants">Restaurants</a>
+        <a href="#order">Order</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#restaurants">Order now</a>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Business-grade food delivery</p>
+          <h1>Fresh meals, fast delivery, and a premium customer experience.</h1>
+          <p>QuickFood connects hungry customers with the best restaurants in town through polished ordering, live tracking, and dependable doorstep delivery.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#restaurants">Explore restaurants</a>
+            <a class="btn btn-secondary" href="#how-it-works">How it works</a>
+          </div>
+          <ul class="hero-points">
+            <li>24/7 support</li>
+            <li>Live delivery tracking</li>
+            <li>Fast, contactless service</li>
+          </ul>
+        </div>
+        <div class="hero-media">
+          <img src="kaipilger-foodora-3402507_1920.jpg" alt="Food delivery rider" />
+          <div class="hero-badge">4.9★ Rated • 15k+ orders monthly</div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat-card"><strong>30+</strong><span>Partner restaurants</span></div>
+        <div class="stat-card"><strong>12 min</strong><span>Average delivery</span></div>
+        <div class="stat-card"><strong>98%</strong><span>On-time arrivals</span></div>
+      </section>
+
+      <section class="section" id="how-it-works">
+        <div class="section-heading">
+          <p class="eyebrow">How it works</p>
+          <h2>Simple steps to a great meal</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <h3>1. Select restaurant</h3>
+            <p>Browse trusted kitchens, top-rated spots, and local favorites.</p>
+          </article>
+          <article class="step-card">
+            <h3>2. Choose your meal</h3>
+            <p>Discover burgers, pizza, bowls, desserts, and beverages in one place.</p>
+          </article>
+          <article class="step-card">
+            <h3>3. Track delivery</h3>
+            <p>Follow your order live and receive updates until it reaches your door.</p>
+          </article>
+          <article class="step-card">
+            <h3>4. Enjoy & repeat</h3>
+            <p>Enjoy fresh food with dependable service and quick reordering.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="restaurants">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Featured restaurants</p>
+            <h2>Popular picks for every craving</h2>
+          </div>
+          <a class="link-btn" href="#contact">Become a partner</a>
+        </div>
+        <div class="cards-grid">
+          <article class="restaurant-card">
+            <img src="fabricio_macedo_photo-beef-5466247_1920.jpg" alt="Steak burger restaurant" />
+            <div class="card-body">
+              <h3>Firehouse Grill</h3>
+              <p>Burgers • Steak • Fast service</p>
+              <span>4.8 ★ • 2.3 km away</span>
+            </div>
+          </article>
+          <article class="restaurant-card">
+            <img src="fabricio_macedo_photo-bowl-5466249_1920%20-%20Copy.jpg" alt="Healthy bowl restaurant" />
+            <div class="card-body">
+              <h3>Green Garden Kitchen</h3>
+              <p>Healthy bowls • Salads • Vegan</p>
+              <span>4.9 ★ • 1.8 km away</span>
+            </div>
+          </article>
+          <article class="restaurant-card">
+            <img src="vahidkanani-pizza-5279379_1920%20-%20Copy.jpg" alt="Pizza restaurant" />
+            <div class="card-body">
+              <h3>Pizza Royale</h3>
+              <p>Pizza • Pasta • Family deals</p>
+              <span>4.7 ★ • 3.1 km away</span>
+            </div>
+          </article>
+          <article class="restaurant-card">
+            <img src="surprising_media-courier-6771892_1920%20-%20Copy.jpg" alt="Delivery service" />
+            <div class="card-body">
+              <h3>QuickWrap House</h3>
+              <p>Wraps • Fries • Late-night bites</p>
+              <span>4.6 ★ • 1.2 km away</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section categories-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Browse by cuisine</p>
+            <h2>Popular food categories</h2>
+          </div>
+        </div>
+        <div class="pill-grid">
+          <span class="pill">Burgers</span>
+          <span class="pill">Pizza</span>
+          <span class="pill">Healthy</span>
+          <span class="pill">Desserts</span>
+          <span class="pill">Drinks</span>
+          <span class="pill">Breakfast</span>
+        </div>
+      </section>
+
+      <section class="section order-section" id="order">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Order online</p>
+            <h2>Build your meal in seconds</h2>
+          </div>
+        </div>
+        <div class="order-layout">
+          <div class="menu-panel">
+            <div class="menu-toolbar">
+              <input id="searchInput" type="text" placeholder="Search dishes or restaurants" />
+              <div id="categoryFilters" class="category-filters"></div>
+            </div>
+            <div id="menuGrid" class="menu-grid"></div>
+          </div>
+
+          <aside class="cart-panel">
+            <div class="cart-header">
+              <h3>Your order</h3>
+              <span>Fast checkout</span>
+            </div>
+            <div id="cartItems" class="cart-items"></div>
+            <div class="cart-footer">
+              <div class="summary-row"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>
+              <div class="summary-row"><span>Delivery</span><strong>$3.50</strong></div>
+              <div class="summary-row total"><span>Total</span><strong id="total">$3.50</strong></div>
+              <button id="checkoutBtn" class="checkout-btn">Continue to checkout</button>
+              <p id="statusMessage" class="status-message">Your order is ready when you are.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section testimonial-section" id="testimonials">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Testimonials</p>
+            <h2>What customers say about QuickFood</h2>
+          </div>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>“QuickFood is the most reliable food delivery experience in town. The food arrives hot and fast.”</p>
+            <strong>— Maya, Downtown</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“The app is easy to use and the variety of restaurants is amazing. Excellent service every time.”</p>
+            <strong>— Ramesh, Lakeside</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“Great packaging, quick updates, and always professional riders. Highly recommended.”</p>
+            <strong>— Anita, Boudha</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="download-banner" id="contact">
+        <div>
+          <p class="eyebrow">Partner with QuickFood</p>
+          <h2>Grow your food brand with a modern delivery experience.</h2>
+          <p>Contact us to bring your restaurant online and reach more customers with QuickFood.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:hello@quickfood.com">Get in touch</a>
+      </section>
+    </main>
+
+    <div id="checkoutModal" class="modal hidden" aria-hidden="true">
+      <div class="modal-card">
+        <h3>Checkout</h3>
+        <p>Enter your details and we’ll prepare your order for delivery.</p>
+        <form id="checkoutForm">
+          <input type="text" id="name" placeholder="Your name" required />
+          <input type="text" id="address" placeholder="Delivery address" required />
+          <input type="tel" id="phone" placeholder="Phone number" required />
+          <button type="submit" class="checkout-btn">Confirm order</button>
+        </form>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div>
+        <strong>QuickFood</strong>
+        <p>Fast, elegant, and dependable food delivery for modern businesses.</p>
+      </div>
+      <div>
+        <strong>Contact</strong>
+        <p>hello@quickfood.com</p>
+        <p>+977 9800000000</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
