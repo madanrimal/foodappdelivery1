@@ -77,6 +77,7 @@ function renderCart() {
   totalEl.textContent = `$${(subtotal + 3.5).toFixed(2)}`;
 }
 
+
 function addToCart(id) {
   const item = menuItems.find(entry => entry.id === Number(id));
   if (!item) return;
@@ -149,3 +150,4 @@ checkoutForm.addEventListener('submit', (event) => {
 renderCategories();
 renderMenu();
 renderCart();
+resizeGameCanvas();

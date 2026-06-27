@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickFood Delivery Dash</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body { background: linear-gradient(135deg, #f8fafc 0%, #d7efff 100%); }
+      .game-shell { max-width: 960px; margin: 0 auto; padding: 24px; }
+      .game-header { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 18px; }
+      .game-header h1 { margin: 0; font-size: clamp(2rem, 4vw, 2.8rem); }
+      .game-description { margin: 0 0 18px; color: #4a5568; line-height: 1.75; }
+      .game-frame { background: #fff; border-radius: 32px; box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12); overflow: hidden; }
+      .game-toolbar { display: flex; justify-content: space-between; align-items: center; padding: 18px 24px; gap: 12px; background: linear-gradient(135deg, #3b82f6, #0ea5e9); color: #fff; }
+      .game-toolbar button { border: none; border-radius: 999px; padding: 10px 14px; background: #fff; color: #0f172a; font-weight: 700; cursor: pointer; }
+      .game-metrics { display: flex; gap: 18px; font-weight: 700; }
+      #gameCanvas { width: 100%; min-height: 520px; display: block; }
+      .game-footer { padding: 18px 24px 24px; color: #475569; }
+      .hero-actions .btn-secondary { background: #fff; color: #0f172a; border: 1px solid rgba(15, 23, 42, 0.12); }
+    </style>
+  </head>
+  <body>
+    <div class="game-shell">
+      <div class="game-header">
+        <div>
+          <p class="eyebrow">QuickFood Arcade</p>
+          <h1>Delivery Dash</h1>
+        </div>
+        <a class="btn btn-secondary" href="index.html">Back to QuickFood</a>
+      </div>
+      <p class="game-description">Use the arrow keys to move the rider and collect green packages while avoiding red obstacles. Catch three deliveries in a row to unlock speed mode.</p>
+      <div class="game-frame">
+        <div class="game-toolbar">
+          <div class="game-metrics">
+            <span>Score: <strong id="gameScore">0</strong></span>
+            <span>Lives: <strong id="gameLives">3</strong></span>
+          </div>
+          <button id="restartGame">Restart</button>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+      </div>
+      <div class="game-footer">
+        <p id="gameStatus">Press restart to begin. Use left/right arrows to move.</p>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
